@@ -1,0 +1,8 @@
+pymupdf
+spacy
+sentence-transformers
+transformers
+torch
+scikit-learn
+numpy
+python-docx
