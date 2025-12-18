@@ -41,3 +41,17 @@ The output is generated in both **machine-readable (JSON)** and
 
 ## 🏗️ System Architecture
 
+PDF / DOCX
+    ↓
+Document Loader (PyMuPDF / python-docx)
+    ↓
+Text Preprocessing (Cleaning, Sentence Splitting, NER)
+    ↓
+Semantic Sentence Ranking (Sentence Transformers)
+    ↓
+Abstractive Summarization (T5 Transformer)
+    ↓
+Keyword Extraction
+    ↓
+Structured Outputs (JSON + TXT)
+
